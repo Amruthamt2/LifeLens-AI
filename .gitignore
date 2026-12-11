@@ -1,0 +1,15 @@
+data/raw/open_food_facts/openfoodfacts-products.jsonl.gz
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.env
+.env.*
+!.env.example
+data/raw/product_data/products_india_enriched.json
+data/raw/product_data/products_india_progress.json
+data/raw/product_data/products_india_raw.json
+data/ingredient_explanations.db
+.venv/
+data/raw/open_food_facts/products_india_raw.json

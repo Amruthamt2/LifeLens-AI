@@ -1,0 +1,61 @@
+{
+  "input_file": "C:\\Users\\Admin\\Desktop\\LifeLens-AI\\data\\raw\\product_data\\products_india_progress.json",
+  "output_file": "C:\\Users\\Admin\\Desktop\\LifeLens-AI\\data\\raw\\product_data\\products_india_processed.json",
+  "product_count": 703,
+  "minimum_category_support": 10,
+  "nutrition_missing_in_source": {
+    "sugars_100g": 67,
+    "salt_100g": 70,
+    "saturated-fat_100g": 108,
+    "fat_100g": 47,
+    "energy-kcal_100g": 41
+  },
+  "invalid_values_detected_in_source": {
+    "salt_100g": 20,
+    "energy-kcal_100g": 1
+  },
+  "valid_source_values": {
+    "sugars_100g": 636,
+    "salt_100g": 613,
+    "saturated-fat_100g": 595,
+    "fat_100g": 656,
+    "energy-kcal_100g": 661
+  },
+  "valid_zero_values_preserved": {
+    "salt_100g": 64,
+    "saturated-fat_100g": 97,
+    "fat_100g": 127,
+    "sugars_100g": 71,
+    "energy-kcal_100g": 21
+  },
+  "filled_using_supported_category_median": {
+    "sugars_100g": 60,
+    "salt_100g": 80,
+    "saturated-fat_100g": 99,
+    "fat_100g": 41,
+    "energy-kcal_100g": 36
+  },
+  "invalid_values_replaced": {
+    "salt_100g": 19,
+    "energy-kcal_100g": 1
+  },
+  "still_unavailable_no_reliable_category": {
+    "sugars_100g": 7,
+    "salt_100g": 10,
+    "saturated-fat_100g": 9,
+    "fat_100g": 6,
+    "energy-kcal_100g": 6
+  },
+  "global_fallback_used": false,
+  "images_missing_before": 6,
+  "images_recovered": 1,
+  "images_still_missing_or_lookup_failed": 5,
+  "notes": [
+    "Original source dataset was not modified.",
+    "Only category medians supported by at least the configured number of valid source records were used.",
+    "No global all-food median was used.",
+    "Valid source zeros were preserved and were not treated as missing.",
+    "Estimated values include source category and sample-count audit metadata.",
+    "Values without a sufficiently supported category remain missing; frontend should show Not available."
+  ]
+}
